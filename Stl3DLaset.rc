@@ -1,0 +1,960 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 中文(简体，中国) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)\r\n"
+    "LANGUAGE 4, 2\r\n"
+    "#pragma code_page(936)\r\n"
+    "#include ""res\\Stl3DLaset.rc2""  // 非 Microsoft Visual C++ 编辑资源\r\n"
+    "#include ""afxres.rc""         // 标准组件\r\n"
+    "#include ""afxprint.rc""       // 打印/打印预览资源\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\logo2.ico"
+
+IDR_Stl3DLasetTYPE      ICON                    "res\\Stl3DLasetDoc.ico"
+
+IDI_ICON4               ICON                    "res\\icon4.ico"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDR_MAINFRAME           BITMAP                  "res\\Toolbar.bmp"
+
+IDB_BITMAP1             BITMAP                  "..\\bin\\bmp\\3surface.bmp"
+
+IDB_BITMAP2             BITMAP                  "..\\bin\\bmp\\9990983.bmp"
+
+IDB_BITMAP3             BITMAP                  "..\\bin\\bmp\\retangle1.bmp"
+
+IDB_BITMAP4             BITMAP                  "..\\bin\\bmp\\retangle2.bmp"
+
+IDB_BITMAP5             BITMAP                  "..\\bin\\bmp\\retangle4.bmp"
+
+IDB_BITMAP6             BITMAP                  "..\\bin\\bmp\\2101058.bmp"
+
+IDB_BITMAP7             BITMAP                  "..\\bin\\bmp\\9687402.bmp"
+
+IDB_BITMAP8             BITMAP                  "..\\bin\\bmp\\9687403.bmp"
+
+IDB_BITMAP9             BITMAP                  "..\\bin\\bmp\\9687404.bmp"
+
+IDB_BITMAP10            BITMAP                  "res\\filesmall.bmp"
+
+IDB_BITMAP11            BITMAP                  "res\\filelarge.bmp"
+
+IDB_BITMAP12            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_zy.bmp"
+
+IDB_BITMAP13            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_zyx.bmp"
+
+IDB_BITMAP14            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_st.bmp"
+
+IDB_BITMAP15            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_stx.bmp"
+
+IDB_BITMAP16            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_sm.bmp"
+
+IDB_BITMAP17            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_smx.bmp"
+
+IDB_BITMAP18            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_cl.bmp"
+
+IDB_BITMAP19            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_clx.bmp"
+
+IDB_BITMAP20            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_tztq.bmp"
+
+IDB_BITMAP21            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_tetqx.bmp"
+
+IDB_BITMAP22            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_qh.bmp"
+
+IDB_BITMAP23            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_qhx.bmp"
+
+IDB_BITMAP24            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_bg.bmp"
+
+IDB_BITMAP25            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_bgx.bmp"
+
+IDB_BITMAP26            BITMAP                  "..\\bin\\bmp\\027.bmp"
+
+IDB_BITMAP27            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_x.bmp"
+
+IDB_BITMAP28            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_xX.bmp"
+
+IDB_BITMAP29            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_xxx.bmp"
+
+IDB_BITMAP30            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_dd.bmp"
+
+IDB_BITMAP31            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_xxxx.bmp"
+
+IDB_BITMAP32            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_dddd.bmp"
+
+IDB_BITMAP33            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_xxxxx.bmp"
+
+IDB_BITMAP34            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_ddddd.bmp"
+
+IDB_BITMAP35            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_FF.bmp"
+
+IDB_BITMAP36            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_ffffd.bmp"
+
+IDB_BITMAP37            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_kkkkK.bmp"
+
+IDB_BITMAP38            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_kkkkkx.bmp"
+
+IDB_BITMAP39            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_clcy.bmp"
+
+IDB_BITMAP40            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_tzys.bmp"
+
+IDB_BITMAP41            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_zd.bmp"
+
+IDB_BITMAP42            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_zm.bmp"
+
+IDB_BITMAP43            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_zx.bmp"
+
+IDB_BITMAP44            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_dkwj.bmp"
+
+IDB_BITMAP45            BITMAP                  "..\\tb\\新建文件夹 (3)\\ID_dkwj1.bmp"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR 16, 15
+BEGIN
+    BUTTON      ID_BUTTON_IMPORTSTEP1
+    BUTTON      ID_FILE_NEW
+    BUTTON      ID_FILE_OPEN
+    BUTTON      ID_FILE_SAVE
+    SEPARATOR
+    BUTTON      ID_EDIT_CUT
+    BUTTON      ID_EDIT_COPY
+    BUTTON      ID_EDIT_PASTE
+    SEPARATOR
+    BUTTON      ID_FILE_PRINT
+    BUTTON      ID_APP_ABOUT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU
+BEGIN
+    POPUP "上下文菜单"
+    BEGIN
+        MENUITEM "打开文件",                        ID_32796
+        MENUITEM "扫描",                          ID_32797
+        MENUITEM "视图",                          ID_32798
+        MENUITEM "编辑",                          ID_32799
+        MENUITEM "特征提取",                        ID_32800
+        MENUITEM "测量",                          ID_32801
+        MENUITEM "报告",                          ID_32804
+        MENUITEM "3D/2D切换",                     ID_32805
+        MENUITEM "分析",                          ID_32803
+        MENUITEM "对比",                          ID_32802
+        POPUP "编辑(&E)"
+        BEGIN
+            MENUITEM "撤消\tCtrl+Z(&U)",              ID_EDIT_UNDO
+            MENUITEM SEPARATOR
+            MENUITEM "剪切\tCtrl+X(&T)",              ID_EDIT_CUT
+            MENUITEM "复制\tCtrl+C(&C)",              ID_EDIT_COPY
+            MENUITEM "粘贴\tCtrl+V(&P)",              ID_EDIT_PASTE
+        END
+        POPUP "视图(&V)"
+        BEGIN
+            MENUITEM "导入step1",                     ID_BUTTON_IMPORTSTEP1
+            MENUITEM "工具栏(&T)",                     ID_VIEW_TOOLBAR
+            MENUITEM "状态栏(&S)",                     ID_VIEW_STATUS_BAR
+        END
+        POPUP "帮助(&H)"
+        BEGIN
+            MENUITEM "关于 ZR3D(&A)...",              ID_APP_ABOUT
+        END
+        POPUP "图形"
+        BEGIN
+            MENUITEM "截面分析",                        ID_SECTION_CUT
+            MENUITEM "拟合对齐",                        ID_FIT_ALIGN
+            MENUITEM "提取交线",                        ID_INTERSECTION
+            MENUITEM "创建报告",                        ID_CREATE_REPORT
+            MENUITEM "对比图挂起",                       ID_HANDUP
+        END
+        POPUP "文件(&F)"
+        BEGIN
+            MENUITEM "导入step1",                     ID_BUTTON_IMPORTSTEP1
+            MENUITEM "新建\tCtrl+N(&N)",              ID_FILE_NEW
+            MENUITEM "打开...\tCtrl+O(&O)",           ID_FILE_OPEN
+            MENUITEM "保存\tCtrl+S(&S)",              ID_FILE_SAVE
+            MENUITEM "另存为(&A)...",                  ID_FILE_SAVE_AS
+            MENUITEM "导入BZL数据",                     32774
+            MENUITEM "导入3D数据",                      32771
+            MENUITEM "导入扫描文件",                      ID_SCAN
+            MENUITEM "加载探头",                        ID_LOAD_PROBE
+            MENUITEM SEPARATOR
+            MENUITEM "传感器",                         ID_menuSensor
+            MENUITEM "显示扫描的数据",                     ID_menuShowSensorData
+            MENUITEM "打印...\tCtrl+P(&P)",           ID_FILE_PRINT
+            MENUITEM "打印预览(&V)",                    ID_FILE_PRINT_PREVIEW
+            MENUITEM "打印设置(&R)...",                 ID_FILE_PRINT_SETUP
+            MENUITEM SEPARATOR
+            MENUITEM "最近的文件",                       ID_FILE_MRU_FILE1
+            MENUITEM SEPARATOR
+            MENUITEM "退出(&X)",                      ID_APP_EXIT
+        END
+        POPUP "操作"
+        BEGIN
+            MENUITEM "CPD2STL",                     ID_CPD2STL
+        END
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "P",            ID_FILE_PRINT,          VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOGEX 0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "关于 ZR3D"
+FONT 9, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "ZR3D Version 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2023",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "确定",IDOK,178,7,50,16,WS_GROUP
+END
+
+IDD_DIALOG_sensor DIALOGEX 0, 0, 379, 169
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Sensor"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    LTEXT           "物体长度:",IDC_STATIC,15,28,39,8
+    EDITTEXT        IDC_EDIT_objectLenMm,57,27,40,14,ES_AUTOHSCROLL
+    LTEXT           "mm",IDC_STATIC,101,30,15,8
+    PUSHBUTTON      "设置",IDC_BTN_setObjectLen,118,28,36,14
+    PUSHBUTTON      "向右扫描",IDC_BTN_objectScanRight,46,47,107,14
+    PUSHBUTTON      "向左扫描",IDC_BTN_objectScanLeft,46,63,107,14
+    PUSHBUTTON      "保存为pcd(ascii)",IDC_BTN_saveASciiPcdData,46,95,107,14
+    PUSHBUTTON      "保存为pcd(binary)",IDC_BTN_saveBinaryPcdData,47,112,107,14
+    PUSHBUTTON      "显示数据",IDC_BTN_showData,47,132,107,14
+    LTEXT           "x起点:",IDC_STATIC,171,30,24,8
+    EDITTEXT        IDC_EDIT_xStartPos,201,29,40,14,ES_AUTOHSCROLL
+    LTEXT           "mm(-16.25~16.25)",IDC_STATIC,248,31,64,8
+    PUSHBUTTON      "更新",IDC_BTN_setXStartPos,316,29,36,14
+    LTEXT           "x范围:",IDC_STATIC,169,51,27,8
+    EDITTEXT        IDC_EDIT_xPosRange,201,50,40,14,ES_AUTOHSCROLL
+    LTEXT           "mm(0~32.5)",IDC_STATIC,248,55,49,8
+    PUSHBUTTON      "更新",IDC_BTN_setXPosRange,316,53,36,14
+    LTEXT           "z起点:",IDC_STATIC,171,74,26,8
+    EDITTEXT        IDC_EDIT_zStartPos,201,73,40,14,ES_AUTOHSCROLL
+    LTEXT           "mm(-12.5~12.5)",IDC_STATIC,248,77,58,8
+    PUSHBUTTON      "更新",IDC_BTN_setZStartPos,317,76,36,14
+    LTEXT           "z范围:",IDC_STATIC,172,97,24,8
+    EDITTEXT        IDC_EDIT_zPosRange,201,96,40,14,ES_AUTOHSCROLL
+    LTEXT           "mm(0~25)",IDC_STATIC,249,101,45,8
+    PUSHBUTTON      "更新",IDC_BTN_setZPosRange,318,98,36,14
+    LTEXT           "曝光:",IDC_STATIC,173,118,23,8
+    EDITTEXT        IDC_EDIT_exposure,195,117,52,14,ES_AUTOHSCROLL
+    LTEXT           "us(3~600000)",IDC_STATIC,249,120,50,8
+    PUSHBUTTON      "更新",IDC_BTN_setExposure,318,119,36,14
+    PUSHBUTTON      "保存点数据",IDC_BTN_savePointCloudData,46,79,107,14
+END
+
+IDD_DIALOG_GOOD_VISION DIALOGEX 0, 0, 310, 177
+STYLE DS_SETFONT | DS_FIXEDSYS | WS_POPUP
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG2 DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "3-2-1建立坐标系"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG3 DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "X-Y-Z建立坐标系"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG4 DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "添加坐标系"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,198,155,50,14
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG_BUILDVERTEX DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "构造点元素"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG_BUILDLINE DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "构造线元素"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG_BUILDPLANE DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "构造面元素"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG_3PLANE DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "三面建立坐标系"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    PUSHBUTTON      "取消",IDCANCEL,252,155,50,14
+END
+
+IDD_DIALOG_MEASUREPLN DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "测量"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG_MEASURECIRCLE DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "测量"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG_MEASUREARC DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "测量"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG_MEASURELN DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "测量"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG_MEASURECYL DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "测量"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG_MEASURECONE DIALOGEX 0, 0, 309, 176
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "测量"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+END
+
+IDD_DIALOG6 DIALOGEX 0, 0, 327, 261
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Dialog"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "确定",IDOK,64,238,50,14
+    PUSHBUTTON      "取消",IDCANCEL,151,238,50,14
+    LTEXT           "测量结果保存目录:",IDC_STATIC,14,30,68,13
+    EDITTEXT        IDC_EDIT_PDF_PATH,85,27,146,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "浏  览",IDC_BTN_SELECT,245,27,50,14
+    CONTROL         "  是否自动生成PDF",IDC_CHECK1,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,17,191,108,10
+    CONTROL         "是否输出过滤点",IDC_CHECK2,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,17,212,95,12
+    LTEXT           "支撑点内环半径：",IDC_STATIC,15,58,68,11
+    LTEXT           "支撑点外环半径：",IDC_STATIC,14,81,68,11
+    EDITTEXT        IDC_EDIT_R1,84,56,97,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_R2,84,79,97,14,ES_AUTOHSCROLL
+    LTEXT           "搜索半径：",IDC_STATIC,14,108,68,11
+    EDITTEXT        IDC_EDIT_SEARCH_RADIUS,84,106,97,14,ES_AUTOHSCROLL
+    LTEXT           "最小邻居数：",IDC_STATIC,14,133,68,11
+    EDITTEXT        IDC_EDIT_MIN_NEIGHBORS,84,131,97,14,ES_AUTOHSCROLL
+    LTEXT           "Z坐标差异阈值：",IDC_STATIC,13,159,68,11
+    EDITTEXT        IDC_EDIT_MIN_ZTHRESHOLD,83,157,97,14,ES_AUTOHSCROLL
+END
+
+IDD_GRID_SETTINGS DIALOGEX 0, 0, 337, 153
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "网格设置"
+FONT 8, "MS Shell Dlg", 400, 0, 0x1
+BEGIN
+    DEFPUSHBUTTON   "显示",IDC_BTN_SHOW,153,132,50,14
+    PUSHBUTTON      "取消",IDCANCEL,280,132,50,14
+    EDITTEXT        IDC_EDIT_XLEN,59,22,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_YLEN,59,45,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_ZLEN,59,68,40,14,ES_AUTOHSCROLL
+    LTEXT           "X长度:",IDC_STATIC,34,25,24,8
+    LTEXT           "Y长度:",IDC_STATIC,33,48,24,8
+    LTEXT           "Z长度:",IDC_STATIC,33,71,24,8
+    COMBOBOX        IDC_COMBO_COLOR,175,57,48,160,CBS_DROPDOWN | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_STEP,187,32,40,14,ES_AUTOHSCROLL
+    LTEXT           "网格单位长度:",IDC_STATIC,133,35,51,8
+    LTEXT           "网格颜色:",IDC_STATIC,133,60,36,8
+    LTEXT           "mm",IDC_STATIC,231,35,13,8
+    DEFPUSHBUTTON   "隐藏",IDC_BTN_HIDE,207,132,50,14
+    LTEXT           "mm",IDC_STATIC,100,25,13,8
+    LTEXT           "mm",IDC_STATIC,100,48,13,8
+    LTEXT           "mm",IDC_STATIC,100,71,13,8
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080403a8"
+        BEGIN
+            VALUE "CompanyName", "TODO: <公司名>"
+            VALUE "FileDescription", "TODO: <文件说明>"
+            VALUE "FileVersion", "1.0.0.1"
+            VALUE "InternalName", "Stl3DLaset.exe"
+            VALUE "LegalCopyright", "TODO: (C) <公司名>。保留所有权利。"
+            VALUE "OriginalFilename", "Stl3DLaset.exe"
+            VALUE "ProductName", "TODO: <产品名>"
+            VALUE "ProductVersion", "1.0.0.1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "翻译", 0x804, 936
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_DIALOG_sensor, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 372
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 162
+    END
+
+    IDD_DIALOG_GOOD_VISION, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 303
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 170
+    END
+
+    IDD_DIALOG2, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG3, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG4, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_BUILDVERTEX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_BUILDLINE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_BUILDPLANE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_3PLANE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_MEASUREPLN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_MEASURECIRCLE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_MEASUREARC, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_MEASURELN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_MEASURECYL, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG_MEASURECONE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 169
+    END
+
+    IDD_DIALOG6, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 320
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 254
+    END
+
+    IDD_GRID_SETTINGS, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 330
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 146
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// AFX_DIALOG_LAYOUT
+//
+
+IDD_FENCEN AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_sensor AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_ABOUTBOX AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_GOOD_VISION AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG2 AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG3 AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG4 AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_BUILDVERTEX AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_BUILDLINE AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_BUILDPLANE AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_3PLANE AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_MEASUREPLN AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_MEASURECIRCLE AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_MEASUREARC AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_MEASURELN AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_MEASURECYL AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG_MEASURECONE AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_DIALOG6 AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+IDD_GRID_SETTINGS AFX_DIALOG_LAYOUT
+BEGIN
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Ribbon
+//
+
+IDR_RIBBON              RT_RIBBON_XML           "res\\ribbon1.mfcribbon-ms"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// PNG
+//
+
+IDB_PNG1                PNG                     "..\\bin\\bmp\\image.jpg"
+
+IDB_PNG2                PNG                     "..\\bin\\bmp\\选点.png"
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE
+BEGIN
+    IDR_MAINFRAME           "Stl3DLaset\n\nStl3DLaset\n\n\nStl3DLaset.Document\nStl3DLaset.Document"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_APP_TITLE       "ZR3D"
+    AFX_IDS_IDLEMESSAGE     "就绪"
+END
+
+STRINGTABLE
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE
+BEGIN
+    ID_BUTTON_IMPORTSTEP1   "ID_32805"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_NEW             "创建新文档\n新建"
+    ID_FILE_OPEN            "打开现有文档\n打开"
+    ID_FILE_CLOSE           "关闭活动文档\n关闭"
+    ID_FILE_SAVE            "保存活动文档\n保存"
+    ID_FILE_SAVE_AS         "用新名称保存活动文档\n另存为"
+    ID_FILE_PAGE_SETUP      "更改打印选项\n页面设置"
+    ID_FILE_PRINT_SETUP     "更改打印机选项和打印选项\n打印设置"
+    ID_FILE_PRINT           "打印活动文档\n打印"
+    ID_FILE_PRINT_PREVIEW   "显示整页\n打印预览"
+END
+
+STRINGTABLE
+BEGIN
+    ID_APP_ABOUT            "显示程序信息、版本号和版权\n关于"
+    ID_APP_EXIT             "退出应用程序；提示保存文档\n退出"
+END
+
+STRINGTABLE
+BEGIN
+    ID_FILE_MRU_FILE1       "打开此文档"
+    ID_FILE_MRU_FILE2       "打开此文档"
+    ID_FILE_MRU_FILE3       "打开此文档"
+    ID_FILE_MRU_FILE4       "打开此文档"
+    ID_FILE_MRU_FILE5       "打开此文档"
+    ID_FILE_MRU_FILE6       "打开此文档"
+    ID_FILE_MRU_FILE7       "打开此文档"
+    ID_FILE_MRU_FILE8       "打开此文档"
+    ID_FILE_MRU_FILE9       "打开此文档"
+    ID_FILE_MRU_FILE10      "打开此文档"
+    ID_FILE_MRU_FILE11      "打开此文档"
+    ID_FILE_MRU_FILE12      "打开此文档"
+    ID_FILE_MRU_FILE13      "打开此文档"
+    ID_FILE_MRU_FILE14      "打开此文档"
+    ID_FILE_MRU_FILE15      "打开此文档"
+    ID_FILE_MRU_FILE16      "打开此文档"
+END
+
+STRINGTABLE
+BEGIN
+    ID_NEXT_PANE            "切换到下一个窗格\n下一窗格"
+    ID_PREV_PANE            "切换回上一个窗格\n上一窗格"
+END
+
+STRINGTABLE
+BEGIN
+    ID_WINDOW_SPLIT         "将活动窗口拆分为多个窗格\n拆分"
+END
+
+STRINGTABLE
+BEGIN
+    ID_EDIT_CLEAR           "清除选定内容\n清除"
+    ID_EDIT_CLEAR_ALL       "清除全部内容\n全部清除"
+    ID_EDIT_COPY            "复制选定内容并将其放到剪贴板上\n复制"
+    ID_EDIT_CUT             "剪切选定内容并将其放到剪贴板上\n剪切"
+    ID_EDIT_FIND            "查找指定的文本\n查找"
+    ID_EDIT_PASTE           "插入剪贴板内容\n粘贴"
+    ID_EDIT_REPEAT          "重复上一操作\n重复"
+    ID_EDIT_REPLACE         "用其他文本替换特定的文本\n替换"
+    ID_EDIT_SELECT_ALL      "选定整个文档\n全选"
+    ID_EDIT_UNDO            "撤消上一操作\n撤消"
+    ID_EDIT_REDO            "恢复上次撤消的操作\n重做"
+END
+
+STRINGTABLE
+BEGIN
+    ID_VIEW_TOOLBAR         "显示或隐藏工具栏\n切换工具栏"
+    ID_VIEW_STATUS_BAR      "显示或隐藏状态栏\n切换状态栏"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCSIZE          "更改窗口大小"
+    AFX_IDS_SCMOVE          "更改窗口位置"
+    AFX_IDS_SCMINIMIZE      "将窗口缩小为图标"
+    AFX_IDS_SCMAXIMIZE      "使窗口最大化显示"
+    AFX_IDS_SCNEXTWINDOW    "切换到下一个文档窗口"
+    AFX_IDS_SCPREVWINDOW    "切换到前一个文档窗口"
+    AFX_IDS_SCCLOSE         "关闭活动窗口并提示保存文档"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_SCRESTORE       "将窗口恢复到正常大小"
+    AFX_IDS_SCTASKLIST      "激活任务列表"
+END
+
+STRINGTABLE
+BEGIN
+    AFX_IDS_PREVIEW_CLOSE   "关闭打印预览模式\n取消预览"
+END
+
+#endif    // 中文(简体，中国) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+LANGUAGE 4, 2
+#pragma code_page(936)
+#include "res\Stl3DLaset.rc2"  // 非 Microsoft Visual C++ 编辑资源
+#include "afxres.rc"         // 标准组件
+#include "afxprint.rc"       // 打印/打印预览资源
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
